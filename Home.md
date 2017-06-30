@@ -2,6 +2,14 @@
 
 ## Apresentação Geral
 
+**Onde?**
+
+No **Instituto de Química (IQ)** da **Universidade de São Paulo (USP)** (provisório)
+
+**Quando?**
+
+Nos dias **10 e 11 de novembro de 2017** (provisório)
+
 
 ## Coordenadores do Evento
 
