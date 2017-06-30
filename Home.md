@@ -21,7 +21,7 @@
 
 [MSc. Sibeli De Carli](http://lattes.cnpq.br/5529229703655057) (doutoranda em Química, Universidade de São Paulo)
 
-[MSc. Franciele Grego Esteves](http://lattes.cnpq.br/6641338008844856) (mestrado em Biologia Celular e Molecular, Universidade Estadual Paulista "Júlio de Mesquita Filho")
+[MSc. Franciele Grego Esteves](http://lattes.cnpq.br/6641338008844856) (doutoranda em Biologia Celular e Molecular, Universidade Estadual Paulista "Júlio de Mesquita Filho")
 
 [MSc. Leonardo Martins Silva](http://lattes.cnpq.br/5256400435234834) (doutorando em Universidade Federal de São Paulo)
 
