@@ -2,9 +2,13 @@
 
 ## Apresentação Geral
 
+**Sobre o evento:**
+
+
+
 **Onde?**
 
-No **Instituto de Química (IQ)** da **Universidade de São Paulo (USP)** (provisório)
+Na **Sala XXX** do **Instituto de Química (IQ)** / **Universidade de São Paulo (USP)** (provisório)
 
 **Quando?**
 
