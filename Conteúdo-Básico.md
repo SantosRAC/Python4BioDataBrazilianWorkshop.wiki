@@ -4,3 +4,4 @@
 * Strings
 * Listas
 * Funções
+* Bibliotecas
