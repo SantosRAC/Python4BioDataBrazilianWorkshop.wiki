@@ -16,3 +16,7 @@
 
 
 ## Guia de Instalação para Linux
+
+
+
+## Guia de Instalação para Machintosh
