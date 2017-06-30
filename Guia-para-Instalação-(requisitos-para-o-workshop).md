@@ -19,4 +19,4 @@
 
 
 
-## Guia de Instalação para Machintosh
+## Guia de Instalação para Mac
