@@ -8,7 +8,7 @@
 
 * matplotlib (versão?)
 * pandas (versão?)
-* 
+* biopython (versão?)
 
 
 ## Guia de Instalação para Windows
