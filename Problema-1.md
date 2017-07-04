@@ -7,3 +7,8 @@
 
 
 ## Desenvolvimento de código
+
+Códigos deverão usar as seguintes bibliotecas de **python 3**:
+
+1. matplotlib
+2. pandas
