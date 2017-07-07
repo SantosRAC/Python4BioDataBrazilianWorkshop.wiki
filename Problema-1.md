@@ -3,7 +3,9 @@
 ## Objetivos
 
 1. Normalizar os dados de expressão gênica para que sejam comparáveis.
+
  a. Comprimento dos transcritos
+
  b. 
 
 2. Verificar se o "n amostral" apresentado é suficiente para análise de expressão diferencial.
