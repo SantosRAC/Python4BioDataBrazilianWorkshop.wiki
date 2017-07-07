@@ -5,7 +5,7 @@
 1. Normalizar os dados (contagem absoluta por gene) de expressão gênica para que sejam comparáveis (entre amostras e entre genes).
 
 Tipos de normalização
-- CPM (entre genes): 
+- CPM: 
 - TPM (entre genes):
 - RPKM (entre genes):
 - FPKM (entre genes):
