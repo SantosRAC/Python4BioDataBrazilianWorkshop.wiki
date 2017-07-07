@@ -2,9 +2,19 @@
 
 ## Objetivos
 
-1. Normalizar os dados de expressão gênica para que sejam comparáveis.
+1. Normalizar os dados de expressão gênica para que sejam comparáveis .
+
 
 - Comprimento dos transcritos
+- Tamanho da biblioteca
+- Número de amostras
+- Dispersão
+
+Tipos de normalização
+- CPM
+- TPM
+- RPKM
+- FPKM
 
 2. Verificar se o "n amostral" apresentado é suficiente para análise de expressão diferencial.
 
@@ -30,3 +40,7 @@ Códigos deverão usar as seguintes bibliotecas de **python 3**:
 ## Referências
 
 Ching, Travers, Sijia Huang, and Lana X. Garmire. "[Power analysis and sample size estimation for RNA-Seq differential expression.](http://rnajournal.cshlp.org/content/20/11/1684.short)" Rna 20.11 (2014): 1684-1696.
+
+## Páginas de interesse
+
+Blog do Dr. Harold Pimentel: "[What the FPKM? A review of RNA-Seq expression units](https://haroldpimentel.wordpress.com/2014/05/08/what-the-fpkm-a-review-rna-seq-expression-units/)"
