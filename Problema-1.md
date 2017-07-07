@@ -2,7 +2,13 @@
 
 ## Objetivos
 
-1. 
+1. Normalizar os dados de expressão gênica para que sejam comparáveis.
+
+2. Verificar se o "n amostral" apresentado é suficiente para análise de expressão diferencial.
+
+3. Identificar os genes diferencialmente expressos.
+
+4. Visualização de dados de expressão.
 
 
 
