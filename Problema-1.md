@@ -46,3 +46,5 @@ Ching, Travers, Sijia Huang, and Lana X. Garmire. "[Power analysis and sample si
 ## Páginas de interesse
 
 Blog do Dr. Harold Pimentel: "[What the FPKM? A review of RNA-Seq expression units](https://haroldpimentel.wordpress.com/2014/05/08/what-the-fpkm-a-review-rna-seq-expression-units/)"
+
+Blog do Dr. Harold Pimentel: "[In RNA-Seq, 2 != 2: Between-sample normalization](https://haroldpimentel.wordpress.com/2014/12/08/in-rna-seq-2-2-between-sample-normalization/)"
