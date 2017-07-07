@@ -5,11 +5,11 @@
 1. Normalizar os dados (contagem absoluta por gene) de expressão gênica para que sejam comparáveis (entre amostras e entre genes).
 
 Tipos de normalização
-- CPM: 
-- TPM (entre genes):
-- RPKM (entre genes):
-- FPKM (entre genes):
-- TMM (entre amostras):
+- CPM: ( número de reads / número de framentos sequenciados ) * 1000000
+- TPM (entre genes): 
+- RPKM (entre genes): 
+- FPKM (entre genes): 
+- TMM (entre amostras): 
 
 Requerimentos:
 - Comprimento dos genes
@@ -19,9 +19,10 @@ Requerimentos:
 
 2. Verificar se o "n amostral" apresentado é suficiente para análise de expressão diferencial.
 
-- 
+
 
 3. Identificar os genes diferencialmente expressos.
+
 
 4. Visualização de dados de expressão.
 
