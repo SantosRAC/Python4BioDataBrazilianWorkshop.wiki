@@ -2,19 +2,20 @@
 
 ## Objetivos
 
-1. Normalizar os dados de expressão gênica para que sejam comparáveis .
-
-
-- Comprimento dos transcritos
-- Tamanho da biblioteca
-- Número de amostras
-- Dispersão
+1. Normalizar os dados (contagem absoluta por gene) de expressão gênica para que sejam comparáveis (entre amostras e entre genes).
 
 Tipos de normalização
-- CPM
-- TPM
-- RPKM
-- FPKM
+- CPM (entre genes): 
+- TPM (entre genes):
+- RPKM (entre genes):
+- FPKM (entre genes):
+- TMM (entre amostras):
+
+Requerimentos:
+- Comprimento dos genes
+- Tamanho da biblioteca (número de fragmentos sequenciados e mapeados)
+- Número de amostras
+- Dispersão
 
 2. Verificar se o "n amostral" apresentado é suficiente para análise de expressão diferencial.
 
