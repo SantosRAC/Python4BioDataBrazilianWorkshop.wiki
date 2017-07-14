@@ -28,8 +28,6 @@ python4biodatabrazil@gmail.com
 
 [Renato Augusto Corrêa dos Santos](http://lattes.cnpq.br/3339727232509001) (mestrando em Genética e Biologia Molecular, Universidade Estadual de Campinas)
 
-[Fernando Marcon Passos](http://lattes.cnpq.br/7748192962646791) (mestrando em Bioinformática, Universidade de São Paulo)
-
 [Alisson Hayasi da Costa](http://lattes.cnpq.br/9412301988979222) (graduando em Ciência da Computação, Universidade Federal de São Carlos)
 
 ## Apoio (Problemas Biológicos)
