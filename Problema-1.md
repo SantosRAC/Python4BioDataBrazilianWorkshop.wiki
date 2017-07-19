@@ -30,12 +30,21 @@ Requerimentos:
 
 ## Desenvolvimento de código
 
-
-
 Códigos deverão usar as seguintes bibliotecas de **python 3.6 (Jupyter Notebook no Anaconda)**:
 
 1. matplotlib
 2. pandas
+
+### Usando o editor do Jupyter notebook
+
+
+
+### Rodando um exemplo de script no Jupyter notebook
+
+
+
+### A tabela com dados de expressão
+
 
 
 ## Referências
