@@ -30,13 +30,15 @@ Do lado direito da página, baixar Python 3.6
 
 ### Inicializando o Anaconda
 
-Anaconda prompt
+As aplicações "Anaconda prompt" e "Anaconda Navigator" deverão estar disponíveis após a instalação.
 
 ### Usando o Jupyter notebook
 
 No prompt de comando do Anaconda,digitar:
 
 `jupyter notebook`
+
+O **Jupyter notebook** deve estar também disponível na página inicial do Anaconda navigator. Basta clicar e uma janela abrirá no navegador.
 
 
 ### Usando o Notebook Editor (no Jupyter notebook)
