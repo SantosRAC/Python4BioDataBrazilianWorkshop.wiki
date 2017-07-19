@@ -30,6 +30,10 @@ python4biodatabrazil@gmail.com
 
 [Alisson Hayasi da Costa](http://lattes.cnpq.br/9412301988979222) (graduando em Ciência da Computação, Universidade Federal de São Carlos)
 
+[Ana Cláudia Martins Ciconelle](http://lattes.cnpq.br/9843982739491765) (mestranda em Bioinformática, Universidade de São Paulo)
+
+[Bruno Ferreira de Souza](http://lattes.cnpq.br/3718166909958453) (mestre em Bioinformática, Universidade de São Paulo)
+
 ## Apoio (Problemas Biológicos)
 
 [MSc. Sibeli De Carli](http://lattes.cnpq.br/5529229703655057) (doutoranda em Química, Universidade de São Paulo)
