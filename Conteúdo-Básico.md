@@ -17,7 +17,7 @@
 
 ## Convenções sobre importação de bibliotecas em Python
 
-Para evitar problemas de nomes de funções 
+Para evitar problemas de nomes de funções (como sugerido em [McKinney, 2012](http://www3.canisius.edu/~yany/python/Python4DataAnalysis.pdf))
 
 `import numpy as np`
 `import pandas as pd`
