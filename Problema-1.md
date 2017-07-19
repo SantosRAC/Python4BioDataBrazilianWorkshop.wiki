@@ -32,11 +32,15 @@ Requerimentos:
 
 
 
-Códigos deverão usar as seguintes bibliotecas de **python 3.6 (Jupiter Notebook no Anaconda)**:
+Códigos deverão usar as seguintes bibliotecas de **python 3.6 (Jupyter Notebook no Anaconda)**:
 
 1. matplotlib
 2. pandas
 
+
+### Usando o Jupyter notebook
+
+`jupyter notebook`
 
 
 ## Referências
