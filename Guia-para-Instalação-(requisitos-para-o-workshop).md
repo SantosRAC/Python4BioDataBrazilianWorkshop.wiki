@@ -23,3 +23,22 @@ Do lado direito da página, baixar Python 3.6
 
 
 ## Guia de Instalação para Mac
+
+
+
+## Testando o notebook
+
+### Inicializando o Anaconda
+
+Anaconda prompt
+
+### Usando o Jupyter notebook
+
+No prompt de comando do Anaconda,digitar:
+
+`jupyter notebook`
+
+
+### Usando o Notebook Editor (no Jupyter notebook)
+
+O Notebook Editor será usado para editar os códigos de Python desenvolvidos durante o workshop.
