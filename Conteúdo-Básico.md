@@ -21,4 +21,4 @@
 
 # Referências
 
-McKinney, Wes. [Python for data analysis: Data wrangling with Pandas, NumPy, and IPython.](www3.canisius.edu/~yany/python/Python4DataAnalysis.pdf) " O'Reilly Media, Inc.", 2012.
+McKinney, Wes. [Python for data analysis: Data wrangling with Pandas, NumPy, and IPython.](http://www3.canisius.edu/~yany/python/Python4DataAnalysis.pdf) " O'Reilly Media, Inc.", 2012.
