@@ -1,6 +1,30 @@
 # Conteúdo Teórico Básico
 
+## Python
+
+### Por que Python?
+
+
+## Objetos
+
+
 ## IPython (Jupyter notebook)
+
+### Vantagens
+
+1. 
+2. 
+3. 
+4. 
+
+### Autocompletar (TAB)
+
+
+
+### Introspecção de objetos (o que são variáveis?)
+
+
+
 
 ## Variáveis
 
@@ -11,13 +35,13 @@
 
 
 
-# Bibliotecas
+## Bibliotecas
 
-## Importando bibliotecas em python
+### Importando bibliotecas em python
 
 `import os`
 
-## Convenções sobre importação de bibliotecas em Python
+### Convenções sobre importação de bibliotecas em Python
 
 Para evitar problemas de nomes de funções (como sugerido em [McKinney, 2012](http://www3.canisius.edu/~yany/python/Python4DataAnalysis.pdf))
 
@@ -29,8 +53,11 @@ Para evitar problemas de nomes de funções (como sugerido em [McKinney, 2012](h
 
 Exemplo de uso de função: `np.arange`
 
-# Manipulando arquivos
+## Manipulando arquivos
 
-# Referências
+* Funções nativas de Python
+* Funções de bibliotecas, como Pandas (neste workshop usaremos as funções de Pandas para importar arquivos de texto)
+
+## Referências
 
 McKinney, Wes. [Python for data analysis: Data wrangling with Pandas, NumPy, and IPython.](http://www3.canisius.edu/~yany/python/Python4DataAnalysis.pdf) " O'Reilly Media, Inc.", 2012.
