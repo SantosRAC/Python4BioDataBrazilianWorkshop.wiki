@@ -20,7 +20,9 @@
 Para evitar problemas de nomes de funções (como sugerido em [McKinney, 2012](http://www3.canisius.edu/~yany/python/Python4DataAnalysis.pdf))
 
 `import numpy as np`
+
 `import pandas as pd`
+
 `import matplotlib.pyplot as plt`
 
 Exemplo de uso de função: `np.arange`
