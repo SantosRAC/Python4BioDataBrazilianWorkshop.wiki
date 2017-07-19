@@ -19,7 +19,7 @@
 
 Do lado direito da página, baixar Python 3.6
 
-### Pacotes de Python 3.6
+### Instalando bibliotecas usadas durante o workshop
 
 * matplotlib
 
@@ -35,6 +35,10 @@ Abra o Anaconda prompt e digite:
 
 `conda install -c biopython biopython`
 
+
+### Verificando se as bibliotecas estão instaladas
+
+`conda list`
 
 ## Guia de Instalação para Linux
 
