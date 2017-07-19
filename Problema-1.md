@@ -40,6 +40,8 @@ Códigos deverão usar as seguintes bibliotecas de **python 3.6 (Jupyter Noteboo
 
 ### Usando o Jupyter notebook
 
+No prompt de comando do Anaconda,digitar:
+
 `jupyter notebook`
 
 
