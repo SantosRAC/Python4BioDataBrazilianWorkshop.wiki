@@ -1,5 +1,11 @@
 # Conteúdo Teórico Básico
 
+## Tópicos desta página (Primeiro dia do Workshop):
+
+* Python
+* Jupyter e IPython notebook (versão HTML do IPython)
+* Conceitos básicos de programação em Python que precedem as práticas (manipulação de arquivos, uso de funções, objetos, etc.)
+
 ## Python
 
 ### Por que Python?
