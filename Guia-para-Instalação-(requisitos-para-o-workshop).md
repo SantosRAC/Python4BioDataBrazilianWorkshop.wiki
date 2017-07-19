@@ -13,9 +13,27 @@
 
 ## Guia de Instalação para Windows
 
+### Anaconda
+
 * [Baixar Anaconda](https://www.continuum.io/downloads)
 
 Do lado direito da página, baixar Python 3.6
+
+### Pacotes de Python 3.6
+
+* matplotlib
+
+
+* pandas 0.20.0rc2
+
+Abra o Anaconda prompt e digite:
+
+`conda install -c pandas pandas`
+
+
+* biopython 1.68
+
+`conda install -c biopython biopython`
 
 
 ## Guia de Instalação para Linux
