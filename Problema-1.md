@@ -2,14 +2,7 @@
 
 ## Objetivos
 
-1. Normalizar os dados (contagem absoluta por gene) de expressão gênica para que sejam comparáveis (entre amostras e entre genes).
-
-Tipos de normalização
-- CPM: ( número de reads / número de framentos sequenciados ) * 1000000
-- TPM (entre genes): 
-- RPKM (entre genes): 
-- FPKM (entre genes): 
-- TMM (entre amostras): 
+1. Calcular estatísticas a partir dos dados de expressão (RPKM)
 
 Requerimentos:
 - Comprimento dos genes
@@ -17,14 +10,7 @@ Requerimentos:
 - Número de amostras
 - Dispersão
 
-2. Verificar se o "n amostral" apresentado é suficiente para análise de expressão diferencial.
-
-
-
-3. Identificar os genes diferencialmente expressos.
-
-
-4. Visualização de dados de expressão.
+2. Visualização de dados de expressão.
 
 
 
@@ -45,6 +31,22 @@ Códigos deverão usar as seguintes bibliotecas de **python 3.6 (Jupyter Noteboo
 
 ### A tabela com dados de expressão
 
+O arquivo usado durante a prática está disponível como material suplementar do artigo:
+
+[Mortazavi et al, 2008](http://www.nature.com/nmeth/journal/v5/n7/full/nmeth.1226.html)
+
+* nmeth.1226-S3
+
+
+
+## Informações adicionais
+
+Tipos de normalização
+- **CPM**: ( número de reads / número de framentos sequenciados ) * 1000000
+- **TPM** (entre genes): 
+- **RPKM** (entre genes): 
+- **FPKM** (entre genes): 
+- **TMM** (entre amostras):
 
 
 ## Referências
