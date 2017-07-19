@@ -38,13 +38,6 @@ Códigos deverão usar as seguintes bibliotecas de **python 3.6 (Jupyter Noteboo
 2. pandas
 
 
-### Usando o Jupyter notebook
-
-No prompt de comando do Anaconda,digitar:
-
-`jupyter notebook`
-
-
 ## Referências
 
 Ching, Travers, Sijia Huang, and Lana X. Garmire. "[Power analysis and sample size estimation for RNA-Seq differential expression.](http://rnajournal.cshlp.org/content/20/11/1684.short)" Rna 20.11 (2014): 1684-1696.
