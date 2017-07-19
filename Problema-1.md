@@ -45,6 +45,8 @@ Ching, Travers, Sijia Huang, and Lana X. Garmire. "[Power analysis and sample si
 
 Mortazavi, Ali, et al. "[Mapping and quantifying mammalian transcriptomes by RNA-Seq.](https://www.nature.com/nmeth/journal/v5/n7/full/nmeth.1226.html)" Nature methods 5.7 (2008): 621-628.
 
+[Python for Data Science](http://wesmckinney.com/)
+
 ## Páginas de interesse
 
 Blog do Dr. Harold Pimentel: "[What the FPKM? A review of RNA-Seq expression units](https://haroldpimentel.wordpress.com/2014/05/08/what-the-fpkm-a-review-rna-seq-expression-units/)"
