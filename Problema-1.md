@@ -15,14 +15,6 @@ Códigos deverão usar as seguintes bibliotecas de **python 3.6 (Jupyter Noteboo
 1. matplotlib
 2. pandas
 
-### Usando o editor do Jupyter notebook
-
-
-
-### Rodando um exemplo de script no Jupyter notebook
-
-
-
 ### A tabela com dados de expressão
 
 O arquivo usado durante a prática está disponível como material suplementar do artigo:
@@ -40,6 +32,9 @@ Linhas seguintes:
 `100008564	17.422	RP23-273B19.1	0.05	0.05	0.27	0.84`
 
 As informações em colunas são separadas por `tab` (tabulação). O arquivo pode ser visualizado no Excel.
+
+### Lendo a tabela e transformando em um objeto de Python (dataFrame de Pandas)
+
 
 ## Informações adicionais
 
