@@ -4,12 +4,6 @@
 
 1. Calcular estatísticas a partir dos dados de expressão (RPKM)
 
-Requerimentos:
-- Comprimento dos genes
-- Tamanho da biblioteca (número de fragmentos sequenciados e mapeados)
-- Número de amostras
-- Dispersão
-
 2. Visualização de dados de expressão.
 
 
@@ -56,6 +50,11 @@ Tipos de normalização
 - **FPKM** (entre genes): 
 - **TMM** (entre amostras):
 
+Requerimentos:
+- Comprimento dos genes
+- Tamanho da biblioteca (número de fragmentos sequenciados e mapeados)
+- Número de amostras
+- Dispersão
 
 ## Referências
 
