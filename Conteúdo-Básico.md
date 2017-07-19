@@ -8,7 +8,7 @@
 ## Objetos
 
 
-## IPython (Jupyter notebook)
+## Jupyter notebook e IPython
 
 ### Vantagens
 
@@ -16,6 +16,10 @@
 2. 
 3. 
 4. 
+
+### O editor de texto do Jupyter notebook
+
+
 
 ### Autocompletar (TAB)
 
