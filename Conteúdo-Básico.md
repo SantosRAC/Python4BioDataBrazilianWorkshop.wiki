@@ -28,6 +28,16 @@
 ### Introspecção de objetos (o que são variáveis?)
 
 
+### Interação com o Sistema Operacional
+
+Para verificar o diretório / pasta atual de trabalho, use:
+
+`%pwd`
+
+Vamos alterar o diretório de trabalho para aquele onde estão os arquivos que vamos manipular durante as práticas.
+
+`%pushd directory`
+
 ### Rodando scripts de Python
 
 No IPython é possível rodar scripts editados e salvos. Exemplo:
