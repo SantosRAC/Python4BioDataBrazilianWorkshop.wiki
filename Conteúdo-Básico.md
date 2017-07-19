@@ -15,7 +15,15 @@
 
 `import os`
 
-## Conveções sobre importação de bibliotecas em python
+## Convenções sobre importação de bibliotecas em Python
+
+Para evitar problemas de nomes de funções 
+
+`import numpy as np`
+`import pandas as pd`
+`import matplotlib.pyplot as plt`
+
+Exemplo de uso de função: `np.arange`
 
 # Manipulando arquivos
 
