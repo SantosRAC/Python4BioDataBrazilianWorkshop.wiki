@@ -1,5 +1,7 @@
 # Conteúdo Teórico Básico
 
+## IPython (Jupyter notebook)
+
 ## Variáveis
 
 ### Strings
