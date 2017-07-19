@@ -32,7 +32,7 @@ Requerimentos:
 
 
 
-Códigos deverão usar as seguintes bibliotecas de **python 3**:
+Códigos deverão usar as seguintes bibliotecas de **python 3.6 (Anaconda)**:
 
 1. matplotlib
 2. pandas
