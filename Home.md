@@ -32,7 +32,7 @@ python4biodatabrazil@gmail.com
 
 [Ana Cláudia Martins Ciconelle](http://lattes.cnpq.br/9843982739491765) (mestranda em Bioinformática, Universidade de São Paulo)
 
-[Bruno Ferreira de Souza](http://lattes.cnpq.br/3718166909958453) (mestre em Bioinformática, Universidade de São Paulo)
+[MSc. Bruno Ferreira de Souza](http://lattes.cnpq.br/3718166909958453) (mestre em Bioinformática, Universidade de São Paulo)
 
 ## Apoio (Problemas Biológicos)
 
