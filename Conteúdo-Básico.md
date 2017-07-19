@@ -24,6 +24,11 @@
 ### Introspecção de objetos (o que são variáveis?)
 
 
+### Rodando scripts de Python
+
+No IPython é possível rodar scripts editados e salvos. Exemplo:
+
+`%run data_analysis_example1.py`
 
 
 ## Variáveis
