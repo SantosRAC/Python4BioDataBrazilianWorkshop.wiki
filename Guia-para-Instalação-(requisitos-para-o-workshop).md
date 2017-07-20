@@ -17,6 +17,8 @@
 
 * [Baixar Anaconda](https://www.continuum.io/downloads)
 
+https://conda.io/docs/test-drive.html
+
 Do lado direito da página, baixar Python 3.6
 
 ### Instalando bibliotecas usadas durante o workshop
