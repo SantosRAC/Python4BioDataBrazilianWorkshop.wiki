@@ -6,7 +6,9 @@
 
 2. Calcular estatísticas a partir dos dados de expressão em múltiplos experimentos
 
-3. Visualização de dados de expressão.
+3. Adicionar informação de anotação
+
+4. Visualização de dados de expressão
 
 
 
