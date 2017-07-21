@@ -41,6 +41,9 @@ As informações em colunas são separadas por `tab` (tabulação). O arquivo po
 ### Lendo a tabela e transformando em um objeto de Python (dataFrame de Pandas)
 
 
+### Dados de anotação
+
+
 ## Informações adicionais
 
 Tipos de normalização
