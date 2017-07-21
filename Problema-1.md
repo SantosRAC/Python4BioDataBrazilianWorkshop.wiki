@@ -43,6 +43,11 @@ As informações em colunas são separadas por `tab` (tabulação). O arquivo po
 
 ### Dados de anotação
 
+Genoma do camundongo (Mus musculus): https://www.ncbi.nlm.nih.gov/genome?LinkName=assembly_genome&from_uid=763931
+
+Informações em formato tabular serão/ foram baixadas para os genes ('related information', lado direito da página do genoma).
+
+INCLUIR O ARQUIVO NO REPOSITÓRIO
 
 ## Informações adicionais
 
