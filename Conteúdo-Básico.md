@@ -72,9 +72,13 @@ String é uma sequência (uma coleção ordenada de objetos), como listas ou tup
 
 No entanto, strings são sequências de 'strings de um caractere'.
 
-`S = 'Spam'`
+`S = 'Spam' # Criando uma string de quatro caracteres`
 
-`len(S)`
+`len(S) # Comprimento da string`
+
+`S[0] # Primeiro elemento da string "S". Sequências em python são indexadas iniciando em zero`
+
+`S[1]`
 
 ### Listas
 
