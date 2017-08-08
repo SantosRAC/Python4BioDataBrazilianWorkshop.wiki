@@ -11,10 +11,6 @@
 ### Por que Python?
 
 
-## Objetos
-
-
-
 ## Jupyter notebook e IPython
 
 ### Vantagens
@@ -30,6 +26,8 @@
 
 ### Autocompletar (TAB)
 
+
+### Objetos
 
 
 ### Introspecção de objetos (o que são variáveis?)
@@ -52,11 +50,23 @@ No IPython é possível rodar scripts editados e salvos. Exemplo:
 `%run data_analysis_example1.py`
 
 
-## Variáveis
+## Variáveis e objetos
+
+### Números
+
+Somando:
+
+`123 + 222`
+
+Multiplicando:
+
+`2 * 100`
 
 ### Strings
 
 ### Listas
+
+### Tuplas
 
 ### Dicionários
 
@@ -67,6 +77,12 @@ No IPython é possível rodar scripts editados e salvos. Exemplo:
 
 
 ## Bibliotecas e módulos
+
+
+
+## Classes
+
+
 
 ### Importando bibliotecas em python
 
