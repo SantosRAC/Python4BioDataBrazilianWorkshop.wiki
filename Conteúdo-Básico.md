@@ -106,7 +106,15 @@ Diferente de strings, listas são mutáveis: é possível modificar os elementos
 
 ### Dicionários
 
+Um dicionário é uma coleção de objetos armazenados por chave ao invés de posição relativa. As chaves não apresentam nenhuma ordem específica, apenas mapeiam valores (objetos).
 
+Como listas, dicionários são mutáveis, podendo ser alterados e aumentados de acordo com a demanda.
+
+`D = {'food': 'Spam', 'quantity': 4, 'color': 'pink'} # Criando o dicionário "D"`
+
+`D['food'] # Retorna o valor associado à chave "food"`
+
+`D['quantity'] += 1 # Associa o valor "1" à chave "quantity"`
 
 #### Métodos para dicionários
 
