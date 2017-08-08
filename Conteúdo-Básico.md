@@ -55,12 +55,17 @@ No IPython é possível rodar scripts editados e salvos. Exemplo:
 
 ### Strings
 
-* Listas
-* Funções
+### Listas
+
+### Dicionários
 
 
 
-## Bibliotecas
+## Funções
+
+
+
+## Bibliotecas e módulos
 
 ### Importando bibliotecas em python
 
