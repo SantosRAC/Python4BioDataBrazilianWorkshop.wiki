@@ -72,6 +72,8 @@ String é uma sequência (uma coleção ordenada de objetos), como listas ou tup
 
 No entanto, strings são sequências de 'strings de um caractere'.
 
+Outra característica de strings é que elas são imutáveis.
+
 `S = 'Spam' # Criando uma string de quatro caracteres`
 
 `len(S) # Comprimento da string`
@@ -80,12 +82,33 @@ No entanto, strings são sequências de 'strings de um caractere'.
 
 `S[1]`
 
+### Métodos
+
 ### Listas
+
+Uma lista é uma forma generalizada de sequência em Python.
+
+A lista é uma coleção ordenada de objetos sem comprimento fixo.
+
+Diferente de strings, listas são mutáveis: é possível modificar os elementos de uma lista 'in place'.
+
+`L = [123, 'spam', 1.23]`
+
+`len(L)`
+
+`L[0]`
+
+`L[-1]`
+
+#### Métodos para listas
 
 ### Tuplas
 
 ### Dicionários
 
+
+
+#### Métodos para dicionários
 
 
 ## Funções
