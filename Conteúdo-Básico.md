@@ -62,6 +62,10 @@ Multiplicando:
 
 `2 * 100`
 
+Multiplicando números do tipo floating-point:
+
+`2 * 1.6`
+
 ### Strings
 
 ### Listas
