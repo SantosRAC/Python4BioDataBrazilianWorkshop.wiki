@@ -40,6 +40,9 @@ As informações em colunas são separadas por `tab` (tabulação). O arquivo po
 
 ### Lendo a tabela e transformando em um objeto de Python (dataFrame de Pandas)
 
+Uma 'série' de pandas é um objeto unidimensional como uma lista que apresenta uma lista associada com 'labels', chamado índice.
+
+Um 'DataFrame' de pandas representa uma estrutura de dados tabular que contém uma coleção de colunas, cada um com um tipo diferente de valor (numérico, 'string', booleana, etc). DataFrame tem índice para linhas e colunas e pode ser pensado como um dicionário de séries (todas que compartilham o mesmo índice).
 
 ### Dados de anotação
 
