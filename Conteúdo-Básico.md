@@ -14,6 +14,7 @@
 ## Objetos
 
 
+
 ## Jupyter notebook e IPython
 
 ### Vantagens
