@@ -68,6 +68,14 @@ Multiplicando números do tipo floating-point:
 
 ### Strings
 
+String é uma sequência (uma coleção ordenada de objetos), como listas ou tuplas.
+
+No entanto, strings são sequências de 'strings de um caractere'.
+
+`S = 'Spam'`
+
+`len(S)`
+
 ### Listas
 
 ### Tuplas
