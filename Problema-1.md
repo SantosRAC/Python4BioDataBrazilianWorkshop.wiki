@@ -42,6 +42,14 @@ As informações em colunas são separadas por `tab` (tabulação). O arquivo po
 
 Uma 'série' de pandas é um objeto unidimensional como uma lista que apresenta uma lista associada com 'labels', chamado índice.
 
+Operação com séries:
+
+`S1 = Series([7.3, -2.5, 3.4, 1.5], index=['a','c','d','e'])`
+
+`S2 = Series([-2.1, 3.6, -1.5, 4, 3.1], index=['a','c','e','f','g'])`
+
+`S1 + S2 # Summing values in different series, but with the same index`
+
 Um 'DataFrame' de pandas representa uma estrutura de dados tabular que contém uma coleção de colunas, cada um com um tipo diferente de valor (numérico, 'string', booleana, etc). DataFrame tem índice para linhas e colunas e pode ser pensado como um dicionário de séries (todas que compartilham o mesmo índice).
 
 ### Dados de anotação
