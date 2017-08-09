@@ -8,7 +8,7 @@
 
 **Onde?**
 
-Na **Sala XXX** do **Instituto de Química (IQ)** / **Universidade de São Paulo (USP)** (provisório)
+Na ** Sala Multimídia, bloco 01 superior, sala 0168** do **Instituto de Química (IQ)** / **Universidade de São Paulo (USP)** (provisório)
 
 **Quando?**
 
