@@ -8,11 +8,11 @@
 
 **Onde?**
 
-Na **Sala Multimídia, bloco 01 superior, sala 0168** do **Instituto de Química (IQ)** / **Universidade de São Paulo (USP)** (provisório)
+Na **Sala Multimídia, bloco 01 superior, sala 0168** do **Instituto de Química (IQ)** / **Universidade de São Paulo (USP)**
 
 **Quando?**
 
-Nos dias **10 e 11 de novembro de 2017** (provisório)
+Nos dias **10 e 11 de novembro de 2017**
 
 **Contato:**
 
