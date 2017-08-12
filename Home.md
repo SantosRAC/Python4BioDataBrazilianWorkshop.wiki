@@ -1,49 +1,46 @@
 # Bem-vindo ao Workshop de Python para Dados Biológicos
 
-## Apresentação Geral
+Pequena descrição
 
+## Apresentação Geral
 **Sobre o evento:**
 
-
-
-**Onde?**
-
-Na **Sala Multimídia, bloco 01 superior, sala 0168** do **Instituto de Química (IQ)** / **Universidade de São Paulo (USP)**
+**Local:** 
+* **Instituto de Química (IQ) da Universidade de São Paulo (USP)**
+* **Sala Multimídia, Bloco 01 Superior, Sala 0168**
 
 **Quando?**
+Nos dias 10 e 11 de Novembro de 2017
 
-Nos dias **10 e 11 de novembro de 2017**
-
-**Contato:**
-
+**Contato**:
 python4biodatabrazil@gmail.com
 
 ## Coordenadores do Evento
 
-[Dra. Flávia Vischi Winck](http://lattes.cnpq.br/5955451630722590) (Instituto de Química, Universidade de São Paulo)
+[Profª Dra. Flávia Vischi Winck](http://lattes.cnpq.br/5955451630722590) (Instituto de Química, Universidade de São Paulo)
 
-[Dr. rer. nat. Diego M. Riaño Pachón](http://lattes.cnpq.br/2580825196325707) (Instituto de Química, Universidade de São Paulo)
+[Profº Dr. Diego Mauricio Riano Pachon](http://lattes.cnpq.br/2580825196325707) (Instituto de Química, Universidade de São Paulo)
 
 ## Apoio (Programação em Python e Bioinformática)
 
-[Renato Augusto Corrêa dos Santos](http://lattes.cnpq.br/3339727232509001) (mestrando em Genética e Biologia Molecular, Universidade Estadual de Campinas)
+[Renato Augusto Corrêa dos Santos](http://lattes.cnpq.br/3339727232509001) (Mestrando em Genética e Biologia Molecular, Universidade Estadual de Campinas)
 
-[Alisson Hayasi da Costa](http://lattes.cnpq.br/9412301988979222) (graduando em Ciência da Computação, Universidade Federal de São Carlos)
+[Alisson Hayasi da Costa](http://lattes.cnpq.br/9412301988979222) (Graduando em Ciência da Computação, Universidade Federal de São Carlos)
 
-[Ana Cláudia Martins Ciconelle](http://lattes.cnpq.br/9843982739491765) (mestranda em Bioinformática, Universidade de São Paulo)
+[Ana Cláudia Martins Ciconelle](http://lattes.cnpq.br/9843982739491765) (Mestranda em Bioinformática, Universidade de São Paulo)
 
-[MSc. Bruno Ferreira de Souza](http://lattes.cnpq.br/3718166909958453) (mestre em Bioinformática, Universidade de São Paulo)
+[MSc. Bruno Ferreira de Souza](http://lattes.cnpq.br/3718166909958453) (Mestre em Bioinformática, Universidade de São Paulo)
 
 ## Apoio (Problemas Biológicos)
 
-[MSc. Sibeli De Carli](http://lattes.cnpq.br/5529229703655057) (doutoranda em Química, Universidade de São Paulo)
+[MSc. Sibeli De Carli](http://lattes.cnpq.br/5529229703655057) (Doutoranda em Química, Universidade de São Paulo)
 
-[MSc. Franciele Grego Esteves](http://lattes.cnpq.br/6641338008844856) (doutoranda em Biologia Celular e Molecular, Universidade Estadual Paulista "Júlio de Mesquita Filho")
+[MSc. Franciele Grego Esteves](http://lattes.cnpq.br/6641338008844856) (Doutoranda em Biologia Celular e Molecular, Universidade Estadual Paulista "Júlio de Mesquita Filho")
 
-[MSc. Leonardo Martins Silva](http://lattes.cnpq.br/5256400435234834) (doutorando em Universidade Federal de São Paulo)
+[MSc. Leonardo Martins Silva](http://lattes.cnpq.br/5256400435234834) (Doutorando em Universidade Federal de São Paulo)
 
 ## Apoio (Organização Geral)
 
-[Raniere Gaia Costa da Silva](http://rgaiacs.com/pages/cv.html) (bacharel em Matemática Aplicada e Computacional, Universidade Estadual de Campinas)
+[Raniere Gaia Costa da Silva](http://rgaiacs.com/pages/cv.html) (Bacharel em Matemática Aplicada e Computacional, Universidade Estadual de Campinas)
 
-[Ana Cláudia Martins Ciconelle](http://lattes.cnpq.br/9843982739491765) (mestranda em Bioinformática, Universidade de São Paulo)
+[Ana Cláudia Martins Ciconelle](http://lattes.cnpq.br/9843982739491765) (Mestranda em Bioinformática, Universidade de São Paulo)
