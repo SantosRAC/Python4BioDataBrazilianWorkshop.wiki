@@ -64,7 +64,7 @@ Se a saída for `x86_64`, seu sistema operacional é de **64 bits**. Caso o cont
 
 Após a conclusão do download, abra o **Terminal** e vá para a pasta **Downloads** executando o comando:
 
-    cd Downloads/
+    cd /home/$USER/Downloads/
 
 Em seguida, se o seu sistema operacional for de **64 bits**, inicie a instalação executando:
 
