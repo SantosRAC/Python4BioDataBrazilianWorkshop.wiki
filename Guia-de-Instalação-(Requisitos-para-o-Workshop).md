@@ -96,7 +96,7 @@ Uma lista de pacotes a serem atualizados será exibida no terminal e será requi
 Ao final, você terá atualizado todos os pacotes pré-instalados do Anaconda, o que inclui pacotes como **NumPy**, **SciPy**, **pandas** e **Jupyter**.
 
 
-## Guia de Instalação para Linux
+## Guia de Instalação para Mac
 
 ?
 
