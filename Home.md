@@ -19,7 +19,7 @@ python4biodatabrazil@gmail.com
 
 [Profª Dra. Flávia Vischi Winck](http://lattes.cnpq.br/5955451630722590) (Instituto de Química, Universidade de São Paulo)
 
-[Profº Dr. Diego Mauricio Riano Pachon](http://lattes.cnpq.br/2580825196325707) (Instituto de Química, Universidade de São Paulo)
+[Dr. Diego Mauricio Riano Pachon](http://lattes.cnpq.br/2580825196325707) (Instituto de Química, Universidade de São Paulo)
 
 ## Apoio (Programação em Python e Bioinformática)
 
