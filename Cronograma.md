@@ -16,11 +16,11 @@
 
 **14-15:25h** Introdução à linguagem Python
 
-**15:25-15:50 Coffee-break
+**15:25-15:50h** Coffee-break
 
-**15:50 - 17:30h Introdução à linguagem Python com aplicações
+**15:50-17:30h** Introdução à linguagem Python com aplicações
 
-**19h - Confraternização (local a definir)
+**19h** - Confraternização (local a definir)
 
 ## SÁBADO (11 de Novembro de 2017)
 
