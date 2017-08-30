@@ -42,3 +42,24 @@ python4biodatabrazil@gmail.com
 [Raniere Gaia Costa da Silva](http://rgaiacs.com/pages/cv.html) (Bacharel em Matemática Aplicada e Computacional, Universidade Estadual de Campinas)
 
 [Ana Cláudia Martins Ciconelle](http://lattes.cnpq.br/9843982739491765) (Mestranda em Bioinformática, Universidade de São Paulo)
+
+## Hospedagem
+
+[Hospedagens](https://www.ime.usp.br/posbioinfo/curso-verao/Hospedagens_Proximas_Cidade_Universita%CC%81ria.pdf) próximas à Cidade Universitária
+
+## Patrocinadores
+
+* [Illumina](https://www.illumina.com/)
+
+* [Exxtend](https://www.exxtend.com.br/)
+
+* [Beckman Coulter](https://www.beckmancoulter.com/)
+
+* [JB Pesquero Laboratório](www.labjbpesquero.com.br/)
+
+## Realização
+
+* [Instituto de Química da Universidade de São Paulo](www.iq.usp.br/)
+
+* [Laboratório de Biologia de Sistemas Regulatórios](https://www.facebook.com/regulatory.systems.biology/)
+
