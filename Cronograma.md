@@ -1,4 +1,4 @@
-# Cronograma / Programação provisória
+# Programação do Workshop
 
 ## SEXTA-FEIRA (10 de Novembro de 2017)
 
