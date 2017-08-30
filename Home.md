@@ -1,19 +1,30 @@
 # Bem-vindo ao Workshop de Python para Dados Biológicos
 
-Pequena descrição
+## Sobre o evento
 
-## Apresentação Geral
-**Sobre o evento:**
+O workshop incluirá:
+
+* Introdução à linguagem Python
+* Aplicação da linguagem (em especial, o uso da biblioteca Pandas) na solução de dois problemas do cotiano de cientistas na área Biológicas envolvendo dados tabulares
+* Palestra sobre o uso de métodos computacionais e programação para solução de problemas biológicos.
+
+## Público-alvo
+
+Aluno de graduação e pós-graduação
+
+## Local e Data
 
 **Local:** 
 * **Instituto de Química (IQ) da Universidade de São Paulo (USP)**
 * **Sala Multimídia, Bloco 01 Superior, Sala 0168**
 
-**Quando?**
+**Data:**
 Nos dias 10 e 11 de Novembro de 2017
 
-**Contato**:
-python4biodatabrazil@gmail.com
+## Contato
+
+* E-mail para contato: python4biodatabrazil@gmail.com
+* Telefone (Renato Santos): (19) 99722-5665
 
 ## Coordenadores do Evento
 
