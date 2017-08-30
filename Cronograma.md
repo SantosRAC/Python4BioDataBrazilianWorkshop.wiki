@@ -1,56 +1,43 @@
 # Cronograma / Programação provisória
 
-## SEXTA-FEIRA (10/11)
+## SEXTA-FEIRA (10 de Novembro de 2017)
 
-8 - 10 - Introducão ao python
+**8-8:30h** Recepção e solução de possíveis problemas de instalação de programas
 
-**Responsáveis:**
+**8:30-10h** Introducão à linguagem Python
 
-10:15-10:40 Coffee-break
+**10-10:25h** Coffee-break
 
-10h-12h - Introdução ao python
+**10:25-12h** Introdução à linguagem Python
 
-**Responsáveis:**
+**12-13h** Almoço
 
-13-15h - "Problemas biológicos e soluções computacionais"
+**13-14h** Palestra "Problemas biológicos e soluções computacionais"
 
-**Responsáveis:**
-Profa. Dra. Flávia V. Winck (Instituto de Química, USP)
-Dr. rer. nat. Diego M. Riaño Pachón
+**14-15:25h** Introdução à linguagem Python
 
-15h - coffee-break
+**15:25-15:50 Coffee-break
 
-15:15 - Introdução ao Python com exemplos em Bioinformática (biopython/pandas)
+**15:50 - 17:30h Introdução à linguagem Python com aplicações
 
-Responsáveis:
+**19h - Confraternização (local a definir)
 
+## SÁBADO (11 de Novembro de 2017)
 
-## SÁBADO (28/10)
+**8-8:30h** - Apresentação de problema 1: Dados tabulares de expressão gênica com RNAseq
 
-8 - 8:30 - Apresentação de problema 1: Análise de dados de RNA-seq (transcriptômica)
+**8:30-10:15h** - Apresentação de soluções para o problema 1 e exercícios
 
-Responsável:
-MSc. Leonardo Martins (doutorando, UNIFESP)
+**10:15-10:40h** Coffee-break
 
-8:30 - 10:15h - Processamento de tabela e obtenção de estatísticas de dados e normalização de dados de RNAseq
+**10:40-12h** Apresentação de soluções para o problema 1 e exercícios
 
-Responsáveis:
+**12-13h** Almoço
 
-10:15 - 10:30 -  coffee-break
+**13-13:30h** Apresentação de problema 2: Análise de dados de proteômica
 
-10:30 - 12h Apresentação de problema 2: 
+**13:30-15:15h** Apresentação de soluções para o problema 2 e exercícios
 
-Responsável:
-MSc. Franciele Grego Esteves (doutoranda, UNESP de Rio Claro)
+**15:15-15:40h** Coffee-break
 
-11 - 12h Automatização da busca de peptídeos em proteoma e anotação (parte 1)
-
-Responsáveis:
-
-13 - 14h Apresentação de problema 2: Análise de dados de Proteômica
-
-14 - 14h30
-
-15 - 17h Automatização da busca de peptídeos em proteoma e anotação
-
-Responsáveis:
+**15:40-17:30h** Apresentação de soluções para o problema 2 e exercícios
