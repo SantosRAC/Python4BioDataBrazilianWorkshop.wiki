@@ -157,3 +157,5 @@ Exemplo de uso de função: `np.arange`
 McKinney, Wes. [Python for data analysis: Data wrangling with Pandas, NumPy, and IPython.](http://www3.canisius.edu/~yany/python/Python4DataAnalysis.pdf) " O'Reilly Media, Inc.", 2012.
 
 Lutz, Mark. Learning Python: Powerful Object-Oriented Programming. " O'Reilly Media, Inc.", 2013.
+
+Lutz, Mark. Python Pocket Reference: Python In Your Pocket. " O'Reilly Media, Inc.", 2014.
