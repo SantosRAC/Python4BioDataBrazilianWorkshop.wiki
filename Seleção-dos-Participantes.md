@@ -2,7 +2,7 @@
 
 Período de inscrição: **1 a 24 de setembro de 2017**
 
-Divulgação dos resultados: **9 de outubro de 2017**
+Divulgação dos resultados da seleção: **9 de outubro de 2017**
 
 # Lista de Selecionados
 
