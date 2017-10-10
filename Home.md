@@ -68,6 +68,8 @@ Nos dias 10 e 11 de Novembro de 2017
 
 * [JB Pesquero Laboratório](www.labjbpesquero.com.br/)
 
+* [Thermo Fisher Scientific](https://www.thermofisher.com/br/pt/home.html)
+
 ## Realização
 
 * [Instituto de Química da Universidade de São Paulo](www.iq.usp.br/)
