@@ -13,7 +13,7 @@ Foram selecionadas **20 pessoas** para participação no workshop:
 * Marina Pupke Marone
 * Paula Salles Goria
 * Leonardo do Amaral Martins
-* Paola Andres Ayala Burbano
+* Paola Andrea Ayala Burbano
 * Thiago Vernaschi Vieira da Costa
 * Natália Fermino Calzado
 * Arthur Sant'Anna Feltrin
@@ -31,3 +31,10 @@ Foram selecionadas **20 pessoas** para participação no workshop:
 * Luis Antonio Rodriguez Carnero
 
 Os participantes selecionados deverão **confirmar a presença** no workshop até o dia **16 de outubro (segunda-feira)**.
+
+# Desistências
+
+* Paola Andrea Ayala Burbano
+
+# Lista FINAL de Participantes
+
