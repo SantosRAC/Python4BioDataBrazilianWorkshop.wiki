@@ -35,6 +35,7 @@ Os participantes selecionados deverão **confirmar a presença** no workshop at�
 # Desistências
 
 * Paola Andrea Ayala Burbano
+* Rodolfo Pereira Graciotti
 
 # Lista FINAL de Participantes
 
