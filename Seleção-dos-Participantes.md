@@ -37,5 +37,10 @@ Os participantes selecionados deverão **confirmar a presença** no workshop at�
 * Paola Andrea Ayala Burbano
 * Rodolfo Pereira Graciotti
 
+# Convocados - lista de espera
+
+* Laura Silva Graner
+* Leonardo Andrade Castro
+
 # Lista FINAL de Participantes
 
