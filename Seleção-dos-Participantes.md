@@ -10,24 +10,24 @@ Foram selecionadas **20 pessoas** para participação no workshop:
 
 
 * João Vicente de Morais Malvezzi
-* Marina Pupke Marone
-* Paula Salles Goria
-* Leonardo do Amaral Martins
+* Marina Pupke Marone (confirmado)
+* Paula Salles Goria (confirmado)
+* Leonardo do Amaral Martins (confirmado)
 * Paola Andrea Ayala Burbano
 * Thiago Vernaschi Vieira da Costa
-* Natália Fermino Calzado
-* Arthur Sant'Anna Feltrin
-* Mariana Dias Guilardi
+* Natália Fermino Calzado (confirmado)
+* Arthur Sant'Anna Feltrin (confirmado)
+* Mariana Dias Guilardi (confirmado)
 * Ailton Pereira da Costa Filho
-* Marcos Aurélio Martins Oliveira da Silva
+* Marcos Aurélio Martins Oliveira da Silva (confirmado)
 * Amanda Monteiro Pereira
 * Rodolfo Pereira Graciotti
 * Luiza Leme
-* Christiane Cardoso
-* Priscila Karla Ferreira dos Santos
-* Augusto Lima Diniz
+* Christiane Cardoso (confirmado)
+* Priscila Karla Ferreira dos Santos (confirmado)
+* Augusto Lima Diniz (confirmado)
 * Douglas Moraes Mendel Soares
-* Mario Andrés Rodríguez Pineda
+* Mario Andrés Rodríguez Pineda (confirmado)
 * Luis Antonio Rodriguez Carnero
 
 Os participantes selecionados deverão **confirmar a presença** no workshop até o dia **16 de outubro (segunda-feira)**.
@@ -40,7 +40,7 @@ Os participantes selecionados deverão **confirmar a presença** no workshop at�
 # Convocados - lista de espera
 
 * Laura Silva Graner
-* Leonardo Andrade Castro
+* Leonardo Andrade Castro (confirmado)
 
 # Lista FINAL de Participantes
 
