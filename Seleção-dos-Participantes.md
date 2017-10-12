@@ -26,7 +26,7 @@ Foram selecionadas **20 pessoas** para participação no workshop:
 * Christiane Cardoso (confirmado)
 * Priscila Karla Ferreira dos Santos (confirmado)
 * Augusto Lima Diniz (confirmado)
-* Douglas Moraes Mendel Soares
+* Douglas Moraes Mendel Soares (confirmado)
 * Mario Andrés Rodríguez Pineda (confirmado)
 * Luis Antonio Rodriguez Carnero
 
