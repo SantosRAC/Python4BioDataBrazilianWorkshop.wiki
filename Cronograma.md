@@ -38,6 +38,6 @@
 
 **13:30-15:15h** Apresentação de soluções para o problema 2 e exercícios
 
-**15:15-15:40h** Coffee-break
+**15:15-15:40h** Coffee-break (formulário com feedback dos participantes)
 
 **15:40-17:30h** Apresentação de soluções para o problema 2 e exercícios
