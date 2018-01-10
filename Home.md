@@ -70,6 +70,8 @@ Nos dias 10 e 11 de Novembro de 2017
 
 * [Thermo Fisher Scientific](https://www.thermofisher.com/br/pt/home.html)
 
+* [Stoller](http://www.stoller.com.br)
+
 ## Realização
 
 * [Instituto de Química da Universidade de São Paulo](www.iq.usp.br/)
